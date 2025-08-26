@@ -1,0 +1,17 @@
+{
+  "BOL": {
+    "count": 10,
+    "fields": [
+      "ShippersBOLNo",
+      "LoadDate",
+      "Origin",
+      "Destination",
+      "ProductDetails",
+      "UNNumber",
+      "HazardClass",
+      "ConsigneeNameAddress",
+      "ShipperNameAddress",
+      "PurchaseOrderNumber"
+    ]
+  }
+}

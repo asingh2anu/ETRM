@@ -1,0 +1,1266 @@
+{
+  "BOL": {
+    "CarrierName": {
+      "aliases": [
+        "shipping company",
+        "freight carrier",
+        "transport provider",
+        "logistics company",
+        "trucking company",
+        "hauler",
+        "cargo operator",
+        "courier service",
+        "delivery company",
+        "freight hauler",
+        "CarrierName",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "shipping company",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "freight carrier",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "transport provider",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "shipping company",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "CarrierSCAC": {
+      "aliases": [
+        "carrier scac code",
+        "shipping scac",
+        "scac id",
+        "scac carrier code",
+        "carrier code",
+        "transport scac",
+        "logistics scac code",
+        "freight scac",
+        "scac number",
+        "carrier short code",
+        "CarrierSCAC",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate",
+        "SCAC",
+        "SCAC Code"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "carrier scac code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "shipping scac",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "scac id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "carrier scac code",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "SealNumber": {
+      "aliases": [
+        "container seal number",
+        "seal id",
+        "seal code",
+        "security seal number",
+        "cargo seal number",
+        "seal tracking number",
+        "seal tag number",
+        "seal reference",
+        "seal lock number",
+        "seal identifier",
+        "SealNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "container seal number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "seal id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "seal code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "container seal number",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "ContainerNumber": {
+      "aliases": [
+        "box number",
+        "shipping container id",
+        "cargo container number",
+        "unit number",
+        "equipment number",
+        "freight container id",
+        "container id",
+        "cntr no",
+        "trailer number",
+        "seal container number",
+        "ContainerNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "box number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "shipping container id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "cargo container number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "box number",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "NetGallons": {
+      "aliases": [
+        "net gallons",
+        "net vol in gallons",
+        "net gallon measure",
+        "gallons net quantity",
+        "net shipment gallons",
+        "net volume gallons",
+        "net fuel gallons",
+        "net gallons shipped",
+        "gallons net amount",
+        "net gallon count",
+        "NetGallons",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "net gallons",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "net vol in gallons",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "net gallon measure",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "net gallons",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "GrossGallons": {
+      "aliases": [
+        "gross gallons",
+        "gross vol in gallons",
+        "gross gallon measure",
+        "gallons gross quantity",
+        "gross shipment gallons",
+        "gross volume gallons",
+        "gross fuel gallons",
+        "gross gallons shipped",
+        "gallons gross amount",
+        "gross gallon count",
+        "GrossGallons",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "gross gallons",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "gross vol in gallons",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "gross gallon measure",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "gross gallons",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "BillTo": {
+      "aliases": [
+        "billing party",
+        "invoice to",
+        "payor",
+        "payer",
+        "billed customer",
+        "bill recipient",
+        "invoice recipient",
+        "payment party",
+        "billing address",
+        "account to bill",
+        "BillTo",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "billing party",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "invoice to",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "payor",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "billing party",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "Notes": {
+      "aliases": [
+        "remarks",
+        "comments",
+        "special instructions",
+        "cargo notes",
+        "shipment notes",
+        "delivery notes",
+        "load notes",
+        "freight notes",
+        "carrier notes",
+        "transport notes",
+        "Notes",
+        "Federal Reserve note",
+        "annotation",
+        "bank bill",
+        "bank note",
+        "banker's bill",
+        "banknote",
+        "bill",
+        "billet",
+        "distinction",
+        "eminence",
+        "government note",
+        "greenback",
+        "line",
+        "mark",
+        "mention",
+        "musical note",
+        "notation",
+        "note",
+        "note of hand"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "remarks",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "comments",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "special instructions",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "remarks",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "DriverName": {
+      "aliases": [
+        "truck driver",
+        "vehicle operator",
+        "driver",
+        "haul driver",
+        "freight driver",
+        "delivery driver",
+        "transport driver",
+        "carrier driver",
+        "shipment driver",
+        "lorry driver",
+        "DriverName",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "truck driver",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "vehicle operator",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "driver",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "truck driver",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "DriverLicense": {
+      "aliases": [
+        "driver's license",
+        "driving license number",
+        "license id",
+        "operator license",
+        "driver id",
+        "vehicle operator license",
+        "driver permit",
+        "license number",
+        "driver identification",
+        "transport license",
+        "DriverLicense",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "driver's license",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "driving license number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "license id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "driver's license",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "VehicleNumber": {
+      "aliases": [
+        "truck number",
+        "vehicle id",
+        "lorry number",
+        "fleet number",
+        "transport vehicle id",
+        "truck plate number",
+        "vehicle registration number",
+        "carrier vehicle number",
+        "trailer id",
+        "haul vehicle number",
+        "VehicleNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "truck number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "vehicle id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "lorry number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "truck number",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "BatchNumber": {
+      "aliases": [
+        "shipment batch number",
+        "load batch id",
+        "production batch number",
+        "cargo batch id",
+        "freight batch number",
+        "consignment batch id",
+        "delivery batch number",
+        "lot number",
+        "batch reference",
+        "batch id",
+        "BatchNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "shipment batch number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "load batch id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "production batch number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "shipment batch number",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "Terminal": {
+      "aliases": [
+        "loading terminal",
+        "fuel terminal",
+        "cargo terminal",
+        "freight terminal",
+        "oil terminal",
+        "distribution terminal",
+        "delivery terminal",
+        "shipping terminal",
+        "dock terminal",
+        "petroleum terminal",
+        "Terminal",
+        "concluding",
+        "depot",
+        "end",
+        "final",
+        "last",
+        "pole",
+        "terminus",
+        "Gravity",
+        "Temperature",
+        "Origin"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "loading terminal",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "fuel terminal",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "cargo terminal",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "loading terminal",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "ModeOfTransport": {
+      "aliases": [
+        "transport mode",
+        "shipping mode",
+        "freight mode",
+        "haul mode",
+        "delivery mode",
+        "method of transport",
+        "cargo mode",
+        "shipment mode",
+        "movement type",
+        "transport method",
+        "ModeOfTransport",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "transport mode",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "shipping mode",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "freight mode",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "transport mode",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "InvoiceNumber": {
+      "aliases": [
+        "invoice no",
+        "bill number",
+        "accounting invoice number",
+        "sales invoice number",
+        "payment invoice id",
+        "invoice reference",
+        "billing id",
+        "invoice code",
+        "invoice record number",
+        "invoice tracking number",
+        "InvoiceNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "invoice no",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "bill number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "accounting invoice number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "invoice no",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "ShippingDate": {
+      "aliases": [
+        "ship date",
+        "dispatch date",
+        "freight date",
+        "shipment date",
+        "cargo departure date",
+        "haul date",
+        "goods ship date",
+        "transport date",
+        "delivery ship date",
+        "carrier departure date",
+        "ShippingDate",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "ship date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "dispatch date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "freight date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "ship date",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "ArrivalDate": {
+      "aliases": [
+        "delivery date",
+        "cargo arrival date",
+        "unloading date",
+        "receiving date",
+        "shipment arrival date",
+        "goods delivery date",
+        "freight arrival date",
+        "dock arrival date",
+        "cargo received date",
+        "final delivery date",
+        "ArrivalDate",
+        "Temperature",
+        "CommodityCode",
+        "FreightTerm"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "delivery date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "cargo arrival date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "unloading date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "delivery date",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "BillOfLadingDate": {
+      "aliases": [
+        "bol date",
+        "lading date",
+        "document issue date",
+        "freight document date",
+        "bill issue date",
+        "lading issue date",
+        "cargo document date",
+        "transport document date",
+        "shipment document date",
+        "waybill date",
+        "BillOfLadingDate",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "bol date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "lading date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "document issue date",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "bol date",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "UNHazmatCode": {
+      "aliases": [
+        "un hazmat code",
+        "hazmat id",
+        "hazardous material code",
+        "dangerous goods un code",
+        "un dg code",
+        "un hazard id",
+        "hazardous goods un code",
+        "un cargo hazard code",
+        "un shipping hazard code",
+        "un dangerous cargo code",
+        "UNHazmatCode",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate",
+        "UNNumber",
+        "UN No",
+        "UN Code"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "un hazmat code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "hazmat id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "hazardous material code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "un hazmat code",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "FreightTerm": {
+      "aliases": [
+        "freight terms",
+        "payment terms",
+        "shipping terms",
+        "cargo payment terms",
+        "transport payment conditions",
+        "delivery terms",
+        "shipment terms",
+        "freight conditions",
+        "billing terms",
+        "carrier payment terms",
+        "FreightTerm",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate",
+        "FreightTerms",
+        "FOB",
+        "Prepaid/Collect"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "freight terms",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "payment terms",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "shipping terms",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "freight terms",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "Temperature": {
+      "aliases": [
+        "cargo temperature",
+        "load temperature",
+        "shipment temperature",
+        "goods temperature",
+        "container temperature",
+        "freight temperature",
+        "transport temperature",
+        "storage temperature",
+        "fuel temperature",
+        "product temperature",
+        "Temperature",
+        "Destination",
+        "State",
+        "Country"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "cargo temperature",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "load temperature",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "shipment temperature",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "cargo temperature",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "Gravity": {
+      "aliases": [
+        "fuel gravity",
+        "product gravity",
+        "load gravity",
+        "specific gravity",
+        "goods gravity",
+        "shipment gravity",
+        "material gravity",
+        "freight gravity",
+        "cargo gravity",
+        "product density",
+        "Gravity",
+        "graveness",
+        "gravitation",
+        "gravitational attraction",
+        "gravitational force",
+        "soberness",
+        "sobriety",
+        "solemnity",
+        "somberness",
+        "sombreness",
+        "State",
+        "Terminal",
+        "Temperature"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "fuel gravity",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "product gravity",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "load gravity",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "fuel gravity",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "DocumentRefNumber": {
+      "aliases": [
+        "document reference number",
+        "doc ref no",
+        "document id",
+        "document tracking number",
+        "reference doc number",
+        "shipment document id",
+        "transport document reference",
+        "freight document id",
+        "load document number",
+        "cargo document reference",
+        "DocumentRefNumber",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "document reference number",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "doc ref no",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "document id",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "document reference number",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "State": {
+      "aliases": [
+        "state name",
+        "province",
+        "region",
+        "territory",
+        "administrative division",
+        "district",
+        "zone",
+        "area",
+        "state code",
+        "governing state",
+        "State",
+        "Department of State",
+        "DoS",
+        "State Department",
+        "United States Department of State",
+        "body politic",
+        "commonwealth",
+        "country",
+        "express",
+        "land",
+        "nation",
+        "posit",
+        "put forward",
+        "res publica",
+        "say",
+        "state of matter",
+        "submit",
+        "tell",
+        "Gravity",
+        "Temperature"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "state name",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "province",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "region",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "state name",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "DestinationState": {
+      "aliases": [
+        "destination state",
+        "arrival state",
+        "receiving state",
+        "end state",
+        "delivery state",
+        "cargo destination state",
+        "shipment destination state",
+        "freight arrival state",
+        "end location state",
+        "final state",
+        "DestinationState",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "destination state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "arrival state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "receiving state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "destination state",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "OriginState": {
+      "aliases": [
+        "origin state",
+        "starting state",
+        "departure state",
+        "loading state",
+        "source state",
+        "shipment origin state",
+        "freight origin state",
+        "starting location state",
+        "dispatch state",
+        "state of departure",
+        "OriginState",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "origin state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "starting state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "departure state",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "origin state",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "TaxInfo": {
+      "aliases": [
+        "tax details",
+        "taxation info",
+        "tax information",
+        "vat info",
+        "tax breakdown",
+        "tax summary",
+        "tax charges",
+        "tax record",
+        "tax invoice",
+        "tax computation",
+        "TaxInfo",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "tax details",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "taxation info",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "tax information",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "tax details",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "Country": {
+      "aliases": [
+        "country name",
+        "nation",
+        "republic",
+        "sovereign state",
+        "federation",
+        "kingdom",
+        "country code",
+        "nation state",
+        "country territory",
+        "country region",
+        "Country",
+        "area",
+        "body politic",
+        "commonwealth",
+        "land",
+        "res publica",
+        "rural area",
+        "state",
+        "Temperature",
+        "Destination"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "country name",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "nation",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "republic",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "country name",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "CommodityCode": {
+      "aliases": [
+        "hs code",
+        "harmonized code",
+        "goods code",
+        "product classification code",
+        "trade code",
+        "customs code",
+        "tariff code",
+        "material code",
+        "cargo classification code",
+        "shipment code",
+        "CommodityCode",
+        "Temperature",
+        "ArrivalDate",
+        "FreightTerm"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "hs code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "harmonized code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "goods code",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "hs code",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    },
+    "HazmatInformation": {
+      "aliases": [
+        "hazmat details",
+        "hazardous material info",
+        "dangerous goods information",
+        "hazmat description",
+        "dg information",
+        "hazardous goods details",
+        "hazard info",
+        "hazardous cargo details",
+        "hazmat shipment details",
+        "dangerous cargo info",
+        "HazmatInformation",
+        "Temperature",
+        "CommodityCode",
+        "ArrivalDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "hazmat details",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "hazardous material info",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          },
+          {
+            "value": "dangerous goods information",
+            "score": 1.0,
+            "technique": "JSON/Config"
+          }
+        ],
+        "final_choice": "hazmat details",
+        "final_score": 1.0,
+        "technique": "JSON/Config"
+      }
+    }
+  }
+}

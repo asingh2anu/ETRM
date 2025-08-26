@@ -1,0 +1,369 @@
+[
+  {
+    "filename": "124298-044996SH.pdf",
+    "template_info": {
+      "template": "BOL",
+      "quality_score": 100.0,
+      "low_quality": false,
+      "available_fields": {
+        "Top 10": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ],
+        "Top 30": [
+          "CarrierName",
+          "CarrierSCAC",
+          "SealNumber",
+          "ContainerNumber",
+          "NetGallons",
+          "GrossGallons",
+          "BillTo",
+          "Notes",
+          "DriverName",
+          "DriverLicense",
+          "VehicleNumber",
+          "BatchNumber",
+          "Terminal",
+          "ModeOfTransport",
+          "InvoiceNumber",
+          "ShippingDate",
+          "ArrivalDate",
+          "BillOfLadingDate",
+          "UNHazmatCode",
+          "FreightTerm",
+          "Temperature",
+          "Gravity",
+          "DocumentRefNumber",
+          "State",
+          "DestinationState",
+          "OriginState",
+          "TaxInfo",
+          "Country",
+          "CommodityCode",
+          "HazmatInformation"
+        ]
+      },
+      "keyword_matches": {
+        "Terminal": [],
+        "BOL": [
+          "Bill",
+          "Lading",
+          "Origin",
+          "Destination",
+          "Consignee",
+          "Shipper"
+        ],
+        "ETRM": [
+          "Commodity",
+          "Contract"
+        ]
+      },
+      "scores": {
+        "Terminal": 0,
+        "BOL": 6,
+        "ETRM": 2
+      },
+      "error": null
+    },
+    "field_agent": {
+      "fields": {
+        "count": 10,
+        "fields": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ]
+      },
+      "synonyms": {
+        "ShippersBOLNo": {
+          "top_3": [
+            {
+              "value": "BOLNumber",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "BOL",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "ShipperNameAddress",
+              "score": 0.5193,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "BOLNumber",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "LoadDate": {
+          "top_3": [
+            {
+              "value": "ArrivalDate",
+              "score": 0.5584,
+              "technique": "SBERT"
+            },
+            {
+              "value": "ShippingDate",
+              "score": 0.5137,
+              "technique": "SBERT"
+            },
+            {
+              "value": "BillOfLadingDate",
+              "score": 0.4916,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "ArrivalDate",
+          "final_score": 0.5584,
+          "technique": "SBERT"
+        },
+        "Origin": {
+          "top_3": [
+            {
+              "value": "ShipFrom",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "Source",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "OriginState",
+              "score": 0.591,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "ShipFrom",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "Destination": {
+          "top_3": [
+            {
+              "value": "ShipTo",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "Receiver",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "DestinationState",
+              "score": 0.6852,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "ShipTo",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "ProductDetails": {
+          "top_3": [
+            {
+              "value": "ProductName",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "Commodity",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "ProductName",
+              "score": 0.6713,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "ProductName",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "UNNumber": {
+          "top_3": [
+            {
+              "value": "ContainerNumber",
+              "score": 0.5019,
+              "technique": "SBERT"
+            },
+            {
+              "value": "VehicleNumber",
+              "score": 0.4907,
+              "technique": "SBERT"
+            },
+            {
+              "value": "SealNumber",
+              "score": 0.4603,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "ContainerNumber",
+          "final_score": 0.5019,
+          "technique": "SBERT"
+        },
+        "HazardClass": {
+          "top_3": [
+            {
+              "value": "SealNumber",
+              "score": 0.3192,
+              "technique": "SBERT"
+            },
+            {
+              "value": "BOLNumber",
+              "score": 0.2469,
+              "technique": "SBERT"
+            },
+            {
+              "value": "Notes",
+              "score": 0.2372,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "SealNumber",
+          "final_score": 0.3192,
+          "technique": "SBERT"
+        },
+        "ConsigneeNameAddress": {
+          "top_3": [
+            {
+              "value": "Consignee",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "ReceiverInfo",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "ShipperNameAddress",
+              "score": 0.5667,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "Consignee",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "ShipperNameAddress": {
+          "top_3": [
+            {
+              "value": "Shipper",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "SenderInfo",
+              "score": 1.0,
+              "technique": "Manual"
+            },
+            {
+              "value": "ConsigneeNameAddress",
+              "score": 0.5667,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "Shipper",
+          "final_score": 1.0,
+          "technique": "Manual"
+        },
+        "PurchaseOrderNumber": {
+          "top_3": [
+            {
+              "value": "InvoiceNumber",
+              "score": 0.5448,
+              "technique": "SBERT"
+            },
+            {
+              "value": "VehicleNumber",
+              "score": 0.4741,
+              "technique": "SBERT"
+            },
+            {
+              "value": "BOLNumber",
+              "score": 0.4336,
+              "technique": "SBERT"
+            }
+          ],
+          "final_choice": "InvoiceNumber",
+          "final_score": 0.5448,
+          "technique": "SBERT"
+        }
+      }
+    },
+    "extraction_result": {
+      "pdf": "124298-044996SH.pdf",
+      "selected_fields": {
+        "count": 10,
+        "fields": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ]
+      },
+      "extracted_data": [
+        {
+          "Field": "count",
+          "Value": "1",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "Field": "fields",
+          "Value": "Table",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Table"
+            }
+          ]
+        }
+      ],
+      "status": [
+        "TableAgent extracted: N/A",
+        "ImageAgent extracted: N/A"
+      ],
+      "errors": [
+        "SemanticAgent: Azure not configured"
+      ]
+    }
+  }
+]

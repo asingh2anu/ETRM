@@ -1,0 +1,54 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "final_choice": "bill of lading number",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "LoadDate": {
+      "final_choice": "shipping date",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "Origin": {
+      "final_choice": "source location",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "Destination": {
+      "final_choice": "end location",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ProductDetails": {
+      "final_choice": "product description",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "UNNumber": {
+      "final_choice": "un id",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "HazardClass": {
+      "final_choice": "hazard category",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ConsigneeNameAddress": {
+      "final_choice": "receiver name",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ShipperNameAddress": {
+      "final_choice": "sender name",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "PurchaseOrderNumber": {
+      "final_choice": "po number",
+      "final_score": 1.0,
+      "technique": "Manual"
+    }
+  }
+}

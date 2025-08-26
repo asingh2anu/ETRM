@@ -1,0 +1,224 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "top_3": [
+        {
+          "value": "bill of lading number",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "bol no",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "freight bill number",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "bill of lading number",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "LoadDate": {
+      "top_3": [
+        {
+          "value": "shipping date",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "dispatch date",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "pickup date",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "shipping date",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "Origin": {
+      "top_3": [
+        {
+          "value": "source location",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "point of origin",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "departure point",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "source location",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "Destination": {
+      "top_3": [
+        {
+          "value": "end location",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "drop point",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "to location",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "end location",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ProductDetails": {
+      "top_3": [
+        {
+          "value": "product description",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "cargo description",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "item details",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "product description",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "UNNumber": {
+      "top_3": [
+        {
+          "value": "un id",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "hazmat number",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "dangerous goods code",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "un id",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "HazardClass": {
+      "top_3": [
+        {
+          "value": "hazard category",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "dangerous goods class",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "dg class",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "hazard category",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ConsigneeNameAddress": {
+      "top_3": [
+        {
+          "value": "receiver name",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "delivery address",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "consignee details",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "receiver name",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "ShipperNameAddress": {
+      "top_3": [
+        {
+          "value": "sender name",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "shipping address",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "shipper details",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "sender name",
+      "final_score": 1.0,
+      "technique": "Manual"
+    },
+    "PurchaseOrderNumber": {
+      "top_3": [
+        {
+          "value": "po number",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "purchase ref number",
+          "score": 1.0,
+          "technique": "Manual"
+        },
+        {
+          "value": "purchase id",
+          "score": 1.0,
+          "technique": "Manual"
+        }
+      ],
+      "final_choice": "po number",
+      "final_score": 1.0,
+      "technique": "Manual"
+    }
+  }
+}

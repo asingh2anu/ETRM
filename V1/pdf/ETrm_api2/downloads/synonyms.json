@@ -1,0 +1,224 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "top_3": [
+        {
+          "value": "bill of lading number",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "bol no",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "freight bill number",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "bill of lading number",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "LoadDate": {
+      "top_3": [
+        {
+          "value": "shipping date",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "dispatch date",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "pickup date",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "shipping date",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "Origin": {
+      "top_3": [
+        {
+          "value": "source location",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "point of origin",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "departure point",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "source location",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "Destination": {
+      "top_3": [
+        {
+          "value": "end location",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "drop point",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "to location",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "end location",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "ProductDetails": {
+      "top_3": [
+        {
+          "value": "product description",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "cargo description",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "item details",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "product description",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "UNNumber": {
+      "top_3": [
+        {
+          "value": "un id",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "hazmat number",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "dangerous goods code",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "un id",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "HazardClass": {
+      "top_3": [
+        {
+          "value": "hazard category",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "dangerous goods class",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "dg class",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "hazard category",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "ConsigneeNameAddress": {
+      "top_3": [
+        {
+          "value": "receiver name",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "delivery address",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "consignee details",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "receiver name",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "ShipperNameAddress": {
+      "top_3": [
+        {
+          "value": "sender name",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "shipping address",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "shipper details",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "sender name",
+      "final_score": 1.0,
+      "technique": "JSON"
+    },
+    "PurchaseOrderNumber": {
+      "top_3": [
+        {
+          "value": "po number",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "purchase ref number",
+          "score": 1.0,
+          "technique": "JSON"
+        },
+        {
+          "value": "purchase id",
+          "score": 1.0,
+          "technique": "JSON"
+        }
+      ],
+      "final_choice": "po number",
+      "final_score": 1.0,
+      "technique": "JSON"
+    }
+  }
+}

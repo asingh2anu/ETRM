@@ -1,0 +1,765 @@
+[
+  {
+    "filename": "124298-044996SH.pdf",
+    "template_info": {
+      "template": "BOL",
+      "quality_score": 100.0,
+      "low_quality": false,
+      "available_fields": {
+        "Top 10": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ],
+        "Top 30": [
+          "CarrierName",
+          "CarrierSCAC",
+          "SealNumber",
+          "ContainerNumber",
+          "NetGallons",
+          "GrossGallons",
+          "BillTo",
+          "Notes",
+          "DriverName",
+          "DriverLicense",
+          "VehicleNumber",
+          "BatchNumber",
+          "Terminal",
+          "ModeOfTransport",
+          "InvoiceNumber",
+          "ShippingDate",
+          "ArrivalDate",
+          "BillOfLadingDate",
+          "UNHazmatCode",
+          "FreightTerm",
+          "Temperature",
+          "Gravity",
+          "DocumentRefNumber",
+          "State",
+          "DestinationState",
+          "OriginState",
+          "TaxInfo",
+          "Country",
+          "CommodityCode",
+          "HazmatInformation"
+        ]
+      },
+      "keyword_matches": {
+        "Terminal": [],
+        "BOL": [
+          "Bill",
+          "Lading",
+          "Origin",
+          "Destination",
+          "Consignee",
+          "Shipper"
+        ],
+        "ETRM": [
+          "Commodity",
+          "Contract"
+        ]
+      },
+      "scores": {
+        "Terminal": 0,
+        "BOL": 6,
+        "ETRM": 2
+      },
+      "error": null
+    },
+    "field_agent": {
+      "fields": {
+        "count": 10,
+        "fields": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ]
+      },
+      "synonyms": {
+        "ShippersBOLNo": {
+          "top_3": [
+            {
+              "value": "bill of lading number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "bol no",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "freight bill number",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "bill of lading number",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "LoadDate": {
+          "top_3": [
+            {
+              "value": "shipping date",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dispatch date",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "pickup date",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "shipping date",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "Origin": {
+          "top_3": [
+            {
+              "value": "source location",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "point of origin",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "departure point",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "source location",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "Destination": {
+          "top_3": [
+            {
+              "value": "end location",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "drop point",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "to location",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "end location",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ProductDetails": {
+          "top_3": [
+            {
+              "value": "product description",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "cargo description",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "item details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "product description",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "UNNumber": {
+          "top_3": [
+            {
+              "value": "un id",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "hazmat number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dangerous goods code",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "un id",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "HazardClass": {
+          "top_3": [
+            {
+              "value": "hazard category",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dangerous goods class",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dg class",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "hazard category",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ConsigneeNameAddress": {
+          "top_3": [
+            {
+              "value": "receiver name",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "delivery address",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "consignee details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "receiver name",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ShipperNameAddress": {
+          "top_3": [
+            {
+              "value": "sender name",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "shipping address",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "shipper details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "sender name",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "PurchaseOrderNumber": {
+          "top_3": [
+            {
+              "value": "po number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "purchase ref number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "purchase id",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "po number",
+          "final_score": 1.0,
+          "technique": "JSON"
+        }
+      }
+    },
+    "extraction_result": {
+      "pdf": "124298-044996SH.pdf",
+      "extracted_data": [
+        {
+          "Field": "Shipper",
+          "OriginalField": "ShippersBOLNo",
+          "Value": "Consignee Shipper",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched"
+        },
+        {
+          "Field": "LoadDate",
+          "OriginalField": "LoadDate",
+          "Value": "SHQX 051719 Outage Gross Loaded Loaded",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "SHQX 051719 Outage Gross Loaded Loaded"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match"
+        },
+        {
+          "Field": "Origin",
+          "OriginalField": "Origin",
+          "Value": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Destination:NANTICOKE, ON Origin:SARNIA, ON"
+            },
+            {
+              "agent": "ImageAgent",
+              "confidence": 0.82,
+              "value": "SARNIA, ON"
+            }
+          ],
+          "AutoCorrectionConfidence": 1.0,
+          "Note": "Fuzzy-matched"
+        },
+        {
+          "Field": "Destination",
+          "OriginalField": "Destination",
+          "Value": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "DirectAgent",
+              "confidence": 0.85,
+              "value": "NANTICOKE, ON Origin:SARNIA, ON"
+            },
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Destination:NANTICOKE, ON Origin:SARNIA, ON"
+            },
+            {
+              "agent": "TableAgent",
+              "confidence": 0.88,
+              "value": "NANTICOKE, ON Origin"
+            },
+            {
+              "agent": "ImageAgent",
+              "confidence": 0.82,
+              "value": "NANTICOKE, ON"
+            }
+          ],
+          "AutoCorrectionConfidence": 1.0,
+          "Note": "Fuzzy-matched"
+        },
+        {
+          "Field": "Product",
+          "OriginalField": "ProductDetails",
+          "Value": "described, packaged, marked and labeled, and are in proper condition",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "described, packaged, marked and labeled, and are in proper condition"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched"
+        },
+        {
+          "Field": "UNNumber",
+          "OriginalField": "UNNumber",
+          "Value": "UN1075// LIQUEFIED PETROLEUM GAS//2.1//",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "UN1075// LIQUEFIED PETROLEUM GAS//2.1//"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match"
+        },
+        {
+          "Field": "HazardClass",
+          "OriginalField": "HazardClass",
+          "Value": "described, packaged, marked and labeled, and are in proper condition",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "described, packaged, marked and labeled, and are in proper condition"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match"
+        },
+        {
+          "Field": "ConsigneeNameAddress",
+          "OriginalField": "ConsigneeNameAddress",
+          "Value": "Consignee Shipper",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match"
+        },
+        {
+          "Field": "Shipper",
+          "OriginalField": "ShipperNameAddress",
+          "Value": "Consignee Shipper",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched"
+        },
+        {
+          "Field": "PurchaseOrderNumber",
+          "OriginalField": "PurchaseOrderNumber",
+          "Value": "SALES CONTRACT NUMBER - IMP00063PS",
+          "Agent": "SemanticAgent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "SemanticAgent",
+              "confidence": 0.9,
+              "value": "SALES CONTRACT NUMBER - IMP00063PS"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match"
+        }
+      ],
+      "status": [
+        "TableAgent extracted: Destination",
+        "ImageAgent extracted: Origin, Destination"
+      ],
+      "errors": [
+        "SemanticAgent: Azure not configured"
+      ]
+    },
+    "abbreviation_results": [
+      {
+        "term": "Shipper",
+        "abbreviation_data": {
+          "term": "Shipper",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "LoadDate",
+        "abbreviation_data": {
+          "term": "LoadDate",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "Origin",
+        "abbreviation_data": {
+          "term": "Origin",
+          "local_synonyms": [
+            "ancestry",
+            "beginning",
+            "blood",
+            "blood line",
+            "bloodline",
+            "descent",
+            "extraction",
+            "inception",
+            "line",
+            "line of descent",
+            "lineage",
+            "origination",
+            "parentage",
+            "pedigree",
+            "root",
+            "rootage",
+            "source",
+            "stemma",
+            "stock"
+          ],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "Destination",
+        "abbreviation_data": {
+          "term": "Destination",
+          "local_synonyms": [
+            "address",
+            "finish",
+            "goal",
+            "name and address",
+            "terminus"
+          ],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "Product",
+        "abbreviation_data": {
+          "term": "Product",
+          "local_synonyms": [
+            "Cartesian product",
+            "intersection",
+            "mathematical product",
+            "merchandise",
+            "production",
+            "ware"
+          ],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "UNNumber",
+        "abbreviation_data": {
+          "term": "UNNumber",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "HazardClass",
+        "abbreviation_data": {
+          "term": "HazardClass",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "ConsigneeNameAddress",
+        "abbreviation_data": {
+          "term": "ConsigneeNameAddress",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.6 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "Shipper",
+        "abbreviation_data": {
+          "term": "Shipper",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      },
+      {
+        "term": "PurchaseOrderNumber",
+        "abbreviation_data": {
+          "term": "PurchaseOrderNumber",
+          "local_synonyms": [],
+          "llm_expansion": "Error from Ollama: model requires more system memory (5.4 GiB) than is available (3.7 GiB) (status code: 500)"
+        }
+      }
+    ],
+    "autocorrect_results": [
+      {
+        "term": "Shipper",
+        "correction": {
+          "original": "Shipper",
+          "corrected": "Shipper",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "LoadDate",
+        "correction": {
+          "original": "LoadDate",
+          "corrected": "LoadDate",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "Origin",
+        "correction": {
+          "original": "Origin",
+          "corrected": "Origin",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "Destination",
+        "correction": {
+          "original": "Destination",
+          "corrected": "Destination",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "Product",
+        "correction": {
+          "original": "Product",
+          "corrected": "Product",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "UNNumber",
+        "correction": {
+          "original": "UNNumber",
+          "corrected": "UNNumber",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "HazardClass",
+        "correction": {
+          "original": "HazardClass",
+          "corrected": "HazardClass",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "ConsigneeNameAddress",
+        "correction": {
+          "original": "ConsigneeNameAddress",
+          "corrected": "ConsigneeNameAddress",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "Shipper",
+        "correction": {
+          "original": "Shipper",
+          "corrected": "Shipper",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "PurchaseOrderNumber",
+        "correction": {
+          "original": "PurchaseOrderNumber",
+          "corrected": "PurchaseOrderNumber",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      }
+    ],
+    "validation_results": {
+      "Product": {
+        "original": "described, packaged, marked and labeled, and are in proper condition",
+        "cleaned": "described, packaged, marked and labeled, and are in proper condition",
+        "is_valid": true,
+        "error": ""
+      },
+      "Origin": {
+        "original": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "cleaned": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "is_valid": true,
+        "error": ""
+      },
+      "Destination": {
+        "original": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "cleaned": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "is_valid": true,
+        "error": ""
+      },
+      "Shipper": {
+        "original": "Consignee Shipper",
+        "cleaned": "Consignee Shipper",
+        "is_valid": true,
+        "error": ""
+      },
+      "BOL Number": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "BOL Date": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "MOT": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "Ship To": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      }
+    }
+  }
+]

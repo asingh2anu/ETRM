@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg2-binary
+pydantic
+pymupdf
+spacy
+sentence-transformers
+pandas
+pdf2image
+pytesseract
+nltk

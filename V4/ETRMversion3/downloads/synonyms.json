@@ -1,0 +1,462 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "manual": [
+        "bill of lading number",
+        "bol no",
+        "freight bill number",
+        "cargo reference",
+        "shipment reference number",
+        "consignment note number",
+        "transport document number",
+        "waybill number",
+        "cargo id",
+        "lading reference"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "bill of lading number",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "bol no",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "freight bill number",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "bill of lading number",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "LoadDate": {
+      "manual": [
+        "shipping date",
+        "dispatch date",
+        "pickup date",
+        "cargo load date",
+        "scheduled load day",
+        "freight departure date",
+        "haul start date",
+        "ship date",
+        "loading date",
+        "transport start date"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "shipping date",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "dispatch date",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "pickup date",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "shipping date",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "Origin": {
+      "manual": [
+        "source location",
+        "point of origin",
+        "departure point",
+        "from location",
+        "origin city",
+        "loading port",
+        "pickup location",
+        "dispatch city",
+        "shipping origin",
+        "start location"
+      ],
+      "chroma": [],
+      "wordnet": [
+        "root",
+        "rootage",
+        "beginning",
+        "blood line",
+        "inception",
+        "lineage",
+        "ancestry",
+        "parentage",
+        "line of descent",
+        "stemma",
+        "extraction",
+        "source",
+        "origination",
+        "line",
+        "bloodline",
+        "descent",
+        "pedigree",
+        "stock",
+        "blood",
+        "origin"
+      ],
+      "spacy": [
+        "Terminal",
+        "Gravity",
+        "Country"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "source location",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "point of origin",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "departure point",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "source location",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "Destination": {
+      "manual": [
+        "end location",
+        "drop point",
+        "to location",
+        "destination city",
+        "delivery point",
+        "receiving location",
+        "unloading port",
+        "final destination",
+        "drop-off city",
+        "receiving station"
+      ],
+      "chroma": [],
+      "wordnet": [
+        "goal",
+        "destination",
+        "name and address",
+        "terminus",
+        "address",
+        "finish"
+      ],
+      "spacy": [
+        "Temperature",
+        "Country",
+        "State"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "end location",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "drop point",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "to location",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "end location",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "ProductDetails": {
+      "manual": [
+        "product description",
+        "cargo description",
+        "item details",
+        "goods description",
+        "shipment details",
+        "load description",
+        "material details",
+        "freight description",
+        "stock description",
+        "commodity details"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "product description",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "cargo description",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "item details",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "product description",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "UNNumber": {
+      "manual": [
+        "un id",
+        "hazmat number",
+        "dangerous goods code",
+        "un hazardous code",
+        "un shipping number",
+        "un dangerous goods id",
+        "un hazard code",
+        "un material number",
+        "un cargo code",
+        "un goods number"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "un id",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "hazmat number",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "dangerous goods code",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "un id",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "HazardClass": {
+      "manual": [
+        "hazard category",
+        "dangerous goods class",
+        "dg class",
+        "hazmat class",
+        "hazard type",
+        "hazard classification",
+        "hazmat category",
+        "danger class",
+        "material hazard class",
+        "cargo hazard type"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "hazard category",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "dangerous goods class",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "dg class",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "hazard category",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "ConsigneeNameAddress": {
+      "manual": [
+        "receiver name",
+        "delivery address",
+        "consignee details",
+        "receiving party",
+        "destination contact",
+        "customer address",
+        "end recipient",
+        "goods receiver",
+        "delivery contact",
+        "recipient info"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "receiver name",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "delivery address",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "consignee details",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "receiver name",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "ShipperNameAddress": {
+      "manual": [
+        "sender name",
+        "shipping address",
+        "shipper details",
+        "dispatching party",
+        "origin contact",
+        "vendor address",
+        "supplier name",
+        "goods sender",
+        "sender details",
+        "consignor name"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ContainerNumber",
+        "ShippingDate"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "sender name",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "shipping address",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "shipper details",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "sender name",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    },
+    "PurchaseOrderNumber": {
+      "manual": [
+        "po number",
+        "purchase ref number",
+        "purchase id",
+        "order reference",
+        "procurement number",
+        "purchase tracking number",
+        "buy order number",
+        "purchase order ref",
+        "order id",
+        "purchase reference"
+      ],
+      "chroma": [],
+      "wordnet": [],
+      "spacy": [
+        "OriginState",
+        "ShipperNameAddress",
+        "ContainerNumber"
+      ],
+      "sbert_top": {
+        "top_3": [
+          {
+            "value": "po number",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "purchase ref number",
+            "score": 1.0,
+            "technique": "JSON"
+          },
+          {
+            "value": "purchase id",
+            "score": 1.0,
+            "technique": "JSON"
+          }
+        ],
+        "final_choice": "po number",
+        "final_score": 1.0,
+        "technique": "JSON"
+      }
+    }
+  }
+}

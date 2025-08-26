@@ -1,0 +1,37 @@
+{
+  "BOL": {
+    "count": 30,
+    "fields": [
+      "CarrierName",
+      "CarrierSCAC",
+      "SealNumber",
+      "ContainerNumber",
+      "NetGallons",
+      "GrossGallons",
+      "BillTo",
+      "Notes",
+      "DriverName",
+      "DriverLicense",
+      "VehicleNumber",
+      "BatchNumber",
+      "Terminal",
+      "ModeOfTransport",
+      "InvoiceNumber",
+      "ShippingDate",
+      "ArrivalDate",
+      "BillOfLadingDate",
+      "UNHazmatCode",
+      "FreightTerm",
+      "Temperature",
+      "Gravity",
+      "DocumentRefNumber",
+      "State",
+      "DestinationState",
+      "OriginState",
+      "TaxInfo",
+      "Country",
+      "CommodityCode",
+      "HazmatInformation"
+    ]
+  }
+}
