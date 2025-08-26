@@ -1,0 +1,7 @@
+# Secrets
+.env
+env
+V1/env
+V1/pdf/ETrm_api2/env
+V3/etrmv3/env
+V6/env
