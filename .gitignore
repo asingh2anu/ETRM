@@ -21,3 +21,4 @@ chroma_db/chroma.sqlite3
 # local/unwanted folders
 NEW)
 tore .
+".env" 
