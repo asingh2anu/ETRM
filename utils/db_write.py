@@ -27,7 +27,10 @@ def save_pipeline_snapshot(snapshot: dict) -> str:
         RETURNING id;
         """
         cur.execute(insert_pipeline_sql, (filename, ts, Json(final_results)))
-        pipeline_id = cur.fetchone()[0]
+        result = cur.fetchone()
+        if result is None:
+            raise Exception("No pipeline_id returned from insert_pipeline_sql")
+        pipeline_id = result[0]
 
         # Insert history row that references the pipeline_id
         hist_sql = """
@@ -36,7 +39,10 @@ def save_pipeline_snapshot(snapshot: dict) -> str:
         RETURNING id;
         """
         cur.execute(hist_sql, (pipeline_id, ts, filename, Json(final_results)))
-        history_id = cur.fetchone()[0]
+        hist_result = cur.fetchone()
+        if hist_result is None:
+            raise Exception("No history_id returned from hist_sql")
+        history_id = hist_result[0]
 
         conn.commit()
         cur.close()

@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: etrm_user
+      POSTGRES_PASSWORD: Skyanu3009
+      POSTGRES_DB: etrm_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"   # host:container (remove if you don't want host access)
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      - db
+    environment:
+      # ensure the app connects to the service name "db"
+      DATABASE_URL: postgresql+psycopg2://etrm_user:Skyanu3009@db:5432/etrm_db
+      # add any other env vars you need, e.g., DEBUG=1, OTHER_API_KEY=...
+    ports:
+      - "8000:8000"
+    volumes:
+      # dev mode: mount local files so you can edit without rebuilding.
+      # remove or comment volumes in production (so image code is used).
+      - ./:/app
+    restart: unless-stopped
+
+volumes:
+  pgdata:

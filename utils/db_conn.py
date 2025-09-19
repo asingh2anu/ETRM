@@ -1,39 +1,36 @@
 # utils/db_conn.py
+"""
+Simple DB connection helpers used by main.py
+Adjust DATABASE_URL or connection creation to match your environment.
+"""
+
+from typing import Optional
 import os
-from psycopg2 import pool
-from dotenv import load_dotenv
+import psycopg2
+import psycopg2.extras
 
-load_dotenv()  # read .env in project root
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql+psycopg2://etrm_user:Skyanu3009@localhost:5432/etrm_db")
 
-PG = {
-    "host": os.getenv("PG_HOST", "localhost"),
-    "port": int(os.getenv("PG_PORT", 5432)),
-    "dbname": os.getenv("PG_DB", "etrm_db"),
-    "user": os.getenv("PG_USER", "postgres"),
-    "password": os.getenv("PG_PASSWORD", "")
-}
-
-# Simple connection pool to reuse connections in FastAPI
-_pg_pool = None
-
-def get_pool(minconn=1, maxconn=5):
-    global _pg_pool
-    if _pg_pool is None:
-        _pg_pool = pool.ThreadedConnectionPool(
-            minconn,
-            maxconn,
-            host=PG["host"],
-            port=PG["port"],
-            dbname=PG["dbname"],
-            user=PG["user"],
-            password=PG["password"],
-        )
-    return _pg_pool
+def _normalize_pg_url(url: str) -> str:
+    # psycopg2 accepts normal postgresql:// or postgresql+psycopg2://
+    if url and url.startswith("postgresql+psycopg2://"):
+        return "postgresql://" + url.split("://", 1)[1]
+    return url
 
 def get_conn():
-    p = get_pool()
-    return p.getconn()
+    """Return a new DB-API connection (psycopg2). Caller should call put_conn(conn) or conn.close()."""
+    dburl = _normalize_pg_url(DATABASE_URL)
+    if not dburl:
+        raise RuntimeError("DATABASE_URL not set")
+    # psycopg2.connect accepts a URL
+    conn = psycopg2.connect(dburl)
+    conn.autocommit = True
+    return conn
 
-def put_conn(conn):
-    p = get_pool()
-    p.putconn(conn)
+def put_conn(conn) -> None:
+    """Return/close connection. Keep simple for now."""
+    try:
+        if conn:
+            conn.close()
+    except Exception:
+        pass

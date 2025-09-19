@@ -31,20 +31,20 @@ adaptive_agent = AdaptiveExtractionAgent("./models/ner/model-best")
 # =================== Patterns / Hints ===================
 
 PRODUCT_KEYWORDS = [
-    r"iso\s*butane(?:\s*non[-\s]*odor(?:ized|ised))?",
+    # r"iso\s*butane(?:\s*non[-\s]*odor(?:ized|ised))?",
     r"butane",
     r"propane",
     r"ulsd",
-    r"benzene",
-    r"base\s+oil",
-    r"neodene\s*26\+?",
-    r"petro\s+oil\s+nec",
-    r"liquefied\s+petroleum\s+gas(?:es)?",
-    r"gasoline",
-    r"jet\s*fuel",
-    r"ethanol",
-    r"biodiesel",
-    r"renewable\s+diesel",
+    # r"benzene",
+    # r"base\s+oil",
+    # r"neodene\s*26\+?",
+    # r"petro\s+oil\s+nec",
+    # r"liquefied\s+petroleum\s+gas(?:es)?",
+    # r"gasoline",
+    # r"jet\s*fuel",
+    # r"ethanol",
+    # r"biodiesel",
+    # r"renewable\s+diesel",
     r"fuel\s+oil",
 ]
 
